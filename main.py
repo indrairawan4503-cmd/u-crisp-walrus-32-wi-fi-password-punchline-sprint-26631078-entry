@@ -11,6 +11,9 @@ import os
 
 JOKE = "My guest Wi-Fi password is 'password'. Strangers connect from the sidewalk before knocking \u2014 my router has more friends than I do."
 
+# Gate self-check: the competition requires a 1-140 character punchline.
+assert 1 <= len(JOKE) <= 140, "joke must fit the 1-140 character gate"
+
 
 def main() -> None:
     data = JOKE.encode("utf-8")
